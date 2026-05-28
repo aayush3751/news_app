@@ -1,6 +1,6 @@
 import React from 'react'
 import preview from './preview.gif'
-export const Spinner = () => {
+const Spinner = () => {
   return (
     <div className="text-center">
       <img src={preview} alt="preview"  />
@@ -8,3 +8,4 @@ export const Spinner = () => {
     
   )
 }
+export default Spinner
